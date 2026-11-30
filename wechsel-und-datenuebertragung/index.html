@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="de-AT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Wechsel und Datenübertragung | Senvia</title><meta name="description" content="So exportieren Sie Ihre Daten aus Senvia und wechseln zu einem anderen Anbieter. Formate, Fristen, Kosten."><meta name="robots" content="index, follow"><meta name="theme-color" content="#0F2440"><link rel="canonical" href="https://senvia.at/wechsel-und-datenuebertragung"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="preload" href="/fonts/plus-jakarta-sans-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><meta property="og:type" content="website"><meta property="og:site_name" content="Senvia"><meta property="og:locale" content="de_AT"><meta property="og:title" content="Wechsel und Datenübertragung | Senvia"><meta property="og:description" content="So exportieren Sie Ihre Daten aus Senvia und wechseln zu einem anderen Anbieter. Formate, Fristen, Kosten."><meta property="og:url" content="https://senvia.at/wechsel-und-datenuebertragung"><meta property="og:image" content="https://senvia.at/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Senvia startet am 1. Jänner 2027."><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/_astro/Base.ChwaemOm.css"></head><body><a class="skip" href="#inhalt">Zum Inhalt springen</a><header class="site-header"><div class="wrap"><a class="logo" href="/" aria-label="Senvia, zur Startseite"><img src="/brand/senvia-wordmark.svg" alt="Senvia" width="132" height="53"></a><nav class="main-nav flat" id="main-nav" aria-label="Hauptnavigation"><a href="/kontakt">Kontakt</a></nav></div></header><main id="inhalt"><section class="hero"><div class="wrap legal article"><h1>Wechsel und Datenübertragung</h1><p>Ihre Daten gehören Ihnen. Sie können sie jederzeit exportieren und zu einem anderen Anbieter oder auf eigene Systeme mitnehmen, auch während und nach dem kostenlosen Test. Diese Seite beschreibt, wie das geht, in welchen Formaten und was es kostet.</p>
+<h2 id="kurz-gesagt">Kurz gesagt</h2>
+<ul>
+<li><strong>Export jederzeit</strong>, im Test, im Abo und nach dem Test (dann schreibgeschützt).</li>
+<li><strong>Keine Wechselentgelte.</strong> Export und Wechsel kosten nichts.</li>
+<li><strong>Offene Formate:</strong> CSV, JSON Lines und PDF, gesammelt in einem ZIP-Archiv mit Inhaltsverzeichnis (Manifest).</li>
+<li><strong>Fristen:</strong> Den Wechsel können Sie mit höchstens 2 Monaten Vorlauf einleiten. Danach unterstützen wir Sie bis zu 30 Tage beim Übergang. Nach Ende Ihres Tarifs oder des Tests bleiben Ihre Daten mindestens 90 Tage schreibgeschützt abrufbar und exportierbar.</li>
+</ul>
+<h2 id="welche-daten-sie-exportieren-können">Welche Daten Sie exportieren können</h2>
+<table>
+<thead>
+<tr>
+<th>Export</th>
+<th>Inhalt</th>
+<th>Format</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kunden</td>
+<td>Ihre Kundenstammdaten</td>
+<td>CSV</td>
+</tr>
+<tr>
+<td>Belege</td>
+<td>Angebote und Rechnungen</td>
+<td>CSV</td>
+</tr>
+<tr>
+<td>Berichte</td>
+<td>Auswertungen, z. B. Umsatz und offene Rechnungen</td>
+<td>CSV</td>
+</tr>
+<tr>
+<td>Komplett-Export</td>
+<td>Belege als PDF, Daten als CSV und JSON Lines, Inhaltsübersicht mit Prüfsummen</td>
+<td>ZIP</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Im Komplett-Export (ZIP) enthalten:</strong></p>
+<ul>
+<li>PDF aller ausgestellten Belege und der Rechnungen, die Senvia Ihnen stellt</li>
+<li>Kunden (<code>kunden.csv</code>) und Belege (<code>belege.csv</code>, höchstens 100.000 Zeilen)</li>
+<li>zu jeder Datentabelle Ihres Betriebs eine JSON-Lines-Datei (rund 40 Tabellen, zum Beispiel Fahrzeuge, Werkstattaufträge, Termine, Verträge, Zahlungen)</li>
+<li>hochgeladene Dateien, derzeit Firmenlogos (bis 64 MiB; was darüber hinausgeht, steht in einer Liste im Archiv)</li>
+<li>eine Inhaltsübersicht (<code>MANIFEST.json</code>) mit SHA-256-Prüfsummen für jede Datei</li>
+<li>beim Modul Taxi: Fahrzeuge (ohne PIN), Verkäufe und Kassenbelege sowie das Datenerfassungsprotokoll der Registrierkassen</li>
+</ul>
+<p><strong>Nicht im Export enthalten:</strong></p>
+<ul>
+<li>E-Mail-Texte</li>
+<li>Benutzerkonten, Zugangsdaten und Sitzungen</li>
+<li>hinterlegte Zahlungsmittel und offene Einladungen</li>
+<li>die Zähler der Nummernkreise (die Belegnummern selbst stehen in den Belegen)</li>
+<li>Abrechnungsdaten von Senvia für Ihr Abo, soweit nicht als Rechnung (PDF) enthalten</li>
+<li>beim Modul Taxi: PIN-Prüfwerte, Anmeldungen und Installationskennungen der App</li>
+</ul>
+<!-- verified by V2 engineering 2026-10-09 against develop d79c093f; uploaded files and logo now in the export (Can decision 2026-11-20, A5); open an actual export once before publishing -->
+<h2 id="so-exportieren-sie">So exportieren Sie</h2>
+<ol>
+<li>Melden Sie sich bei app.senvia.at an. Das geht auch nach Testende mit schreibgeschütztem Zugang.</li>
+<li>Öffnen Sie unter <strong>Finanzen</strong> den Bereich <strong>Exporte</strong>. Den Komplett-Export können Inhaber und Administratoren erstellen. Die Listen als CSV und die Berichte hängen von Ihrer Rolle ab.</li>
+<li>Wählen Sie den Export und laden Sie die Datei herunter.</li>
+</ol>
+<p><strong>Grenzen des Komplett-Exports:</strong> Es läuft höchstens ein Export gleichzeitig, Sie können 3 Exporte pro 24 Stunden anfordern, das Archiv darf unkomprimiert höchstens 512 MiB groß sein, und der Download ist 14 Tage verfügbar.</p>
+<h2 id="datenformate-register">Datenformate (Register)</h2>
+<p>Die genaue Struktur jeder Exportdatei beschreiben wir hier. Wir halten diese Liste aktuell.</p>
+<p>Die Struktur jeder Exportdatei beschreibt die Seite <a href="/wechsel-und-datenuebertragung/datenstrukturen">Datenstrukturen</a>.</p>
+<h2 id="wechsel-zu-einem-anderen-anbieter">Wechsel zu einem anderen Anbieter</h2>
+<p>So läuft ein Wechsel ab:</p>
+<ol>
+<li><strong>Antrag im Konto:</strong> Sie beantragen im Konto unter „Abo“, dass Sie wechseln, die Daten auf eigene Systeme übernehmen oder die Daten löschen lassen wollen. Bei einem Wechsel können Sie den neuen Anbieter angeben, falls wir mit ihm Kontakt aufnehmen sollen. Eine Mitteilung per E-Mail reicht dafür nicht.</li>
+<li><strong>Kündigungsfrist:</strong> höchstens 2 Monate.</li>
+<li><strong>Übergang:</strong> Danach haben Sie bis zu 30 Kalendertage, um den Wechsel abzuschließen. Wir unterstützen Sie dabei und halten Senvia in dieser Zeit für Sie verfügbar. Sie können diesen Zeitraum einmal verlängern.</li>
+<li><strong>Abruf:</strong> Danach bleiben Ihre Daten mindestens 90 Tage ab Ende des Tarifs schreibgeschützt abrufbar und exportierbar.</li>
+<li><strong>Löschung:</strong> Danach können Ihre Daten gelöscht werden.</li>
+</ol>
+<p><strong>Was Sie beim neuen Anbieter beachten sollten:</strong> Senvia kann Kunden nur per CSV mit Semikolon importieren. Eine direkte Übergabe an DATEV oder BMD gibt es nicht. Prüfen Sie beim neuen Anbieter, welche der oben genannten Formate er einlesen kann.</p>
+<p><strong>Schnittstelle:</strong> Als Schnittstelle für die Datenübertragung stellen wir den oben beschriebenen Export bereit: ein dokumentiertes Archiv, das Sie in der Anwendung herunterladen und das wir versioniert beschreiben. Für die automatische Übertragung bieten wir eine Schnittstelle (API) für den Gesamtexport an: Der Inhaber des Betriebs erzeugt in der Anwendung einen Zugangsschlüssel, mit dem ein Programm den Export anfordern und herunterladen kann. Weitere Schnittstellen bieten wir derzeit nicht an. Die Datenstrukturen des Exports beschreibt die Seite <a href="/wechsel-und-datenuebertragung/datenstrukturen">Datenstrukturen</a>.</p>
+<h2 id="kosten">Kosten</h2>
+<ul>
+<li><strong>Wechsel und Export kosten nichts.</strong> Wir verlangen keine Wechselentgelte und keine Entgelte für die Datenübertragung.</li>
+<li><strong>Laufende Preise</strong> stehen in § 6 unserer <a href="/agb">AGB</a>. Alle Preise netto zzgl. 20 % USt.</li>
+</ul>
+<h2 id="wo-ihre-daten-verarbeitet-werden">Wo Ihre Daten verarbeitet werden</h2>
+<ul>
+<li><strong>Infrastruktur:</strong> Senvia läuft bei der Hetzner Online GmbH, Rechenzentrum in Deutschland (Nürnberg; Datensicherungen in Falkenstein). Die Infrastruktur unterliegt deutschem Recht und dem Recht der Europäischen Union.</li>
+<li><strong>Schutz vor Zugriff durch Behörden außerhalb der EU:</strong> Die Rechenzentren stehen in Deutschland. Senvia und der Hoster unterliegen dem Recht der Europäischen Union. Die Übertragung und die Datensicherungen sind verschlüsselt. Jede Anfrage einer Behörde prüfen wir auf ihre Rechtsgrundlage.</li>
+<li><strong>Registrierkasse:</strong> Die Belege werden über A-Trust GmbH in Wien signiert. Kartenzahlungen im Modul Taxi laufen über das eigene SumUp-Konto Ihres Betriebs.</li>
+</ul>
+<h2 id="rechtliches">Rechtliches</h2>
+<p>Die verbindlichen Regeln zu Wechsel, Fristen und Löschung stehen in unseren <a href="/agb">AGB</a>. Diese Seite fasst sie nach der EU-Datenverordnung (Data Act, Verordnung (EU) 2023/2854) zusammen. Fragen beantworten wir unter <a href="mailto:office@senvia.at">office@senvia.at</a>.</p>
+<p>Stand: 30. November 2026</p>
+</div></section></main><footer class="site-footer"><div class="wrap"><img src="/brand/senvia-wordmark-reverse.svg" alt="Senvia" width="132" height="53"><div class="cols"><nav aria-label="Rechtliches und Kontakt"><a href="/kontakt">Kontakt</a><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz Website</a><a href="/datenschutz-app">Datenschutz App</a><a href="/wechsel-und-datenuebertragung">Wechsel und Daten</a><a href="/agb">AGB</a><a href="/avv">Auftragsverarbeitung</a><a href="mailto:office@senvia.at">office@senvia.at</a></nav></div></div></footer></body></html>
